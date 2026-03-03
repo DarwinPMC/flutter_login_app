@@ -1,0 +1,21 @@
+# Plan de Ejecución del Proyecto Flutter
+
+Este plan detalla los pasos para documentar cómo levantar y probar la aplicación de asistencia.
+
+## Cambios Propuestos
+
+### Documentación
+#### [NEW] [README.md](file:///c:/Users/user/.gemini/antigravity/scratch/flutter_login_app/README.md)
+Crear un archivo README con instrucciones claras sobre pre-requisitos, instalación y comandos de ejecución.
+
+## Plan de Verificación
+
+### Verificación Manual
+1. Abrir una terminal en la raíz del proyecto.
+2. Ejecutar `flutter doctor` para verificar el entorno.
+3. Ejecutar `flutter pub get` para instalar dependencias.
+4. Ejecutar `flutter run` y verificar que la aplicación inicie en un emulador o dispositivo conectado.
+5. Iniciar sesión usando:
+   - `admin@test.com` (Rol Admin)
+   - `docente@test.com` (Rol Docente)
+   - `alumno@test.com` (Rol Alumno)
